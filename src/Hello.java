@@ -1,4 +1,5 @@
 public class Hello {
-    statuc void main() {
+    static void main() {
         System.out.println("Hello World!");
     }
+}
